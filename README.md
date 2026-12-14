@@ -1,4 +1,4 @@
-OASIS INFOBYTE – DATA ANALYTICS INTERNSHIP
+#**OASIS INFOBYTE – DATA ANALYTICS INTERNSHIP**
 
 Welcome to my Oasis Infobyte Data Analytics Internship Projects repository!
 
@@ -6,15 +6,15 @@ This repository showcases my practical projects completed during the Oasis Infob
 
 ---
 
-📂 PROJECTS
+##**📂 PROJECTS**
 
-🔹 TASK 1: RETAIL SALES EXPLORATORY DATA ANALYSIS (EDA)
+###**🔹 TASK 1: RETAIL SALES EXPLORATORY DATA ANALYSIS (EDA)**
 
-🎯 OBJECTIVE
+####**🎯 OBJECTIVE**
 
 Analyze retail sales data to identify sales trends, customer purchasing behaviour, and product performance.
 
-🛠️ TOOLS & TECHNOLOGIES
+####**🛠️ TOOLS & TECHNOLOGIES**
 
 - Python
 - Pandas
@@ -23,7 +23,7 @@ Analyze retail sales data to identify sales trends, customer purchasing behaviou
 - Seaborn
 - Jupyter Notebook
 
-📊 KEY ACTIVITIES
+####**📊 KEY ACTIVITIES**
 
 - Data Loading and Inspection
 - Data Cleaning and Preprocessing
@@ -34,7 +34,7 @@ Analyze retail sales data to identify sales trends, customer purchasing behaviou
 - Data Visualization
 - Business Insights and Recommendations
 
-💡 KEY FINDINGS
+####**💡 KEY FINDINGS**
 
 METRIC| RESULT
 Total Transactions| 1,000
@@ -46,7 +46,7 @@ Highest Sales Month| May
 
 ---
 
-📚 SKILLS & LEARNING
+####**📚 SKILLS & LEARNING**
 
 - Python Programming
 - Exploratory Data Analysis (EDA)
@@ -57,7 +57,7 @@ Highest Sales Month| May
 
 ---
 
-🏢 INTERNSHIP DETAILS
+####**🏢 INTERNSHIP DETAILS**
 
 - Organization: Oasis Infobyte
 - Domain: Data Analytics
@@ -65,6 +65,6 @@ Highest Sales Month| May
 
 ---
 
-⭐ ACKNOWLEDGEMENT
+####**⭐ ACKNOWLEDGEMENT**
 
 Thank you for visiting my repository!
