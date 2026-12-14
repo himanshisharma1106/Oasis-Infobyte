@@ -1,4 +1,4 @@
-Oasis Infobyte – Data Analytics Internship
+OASIS INFOBYTE – DATA ANALYTICS INTERNSHIP
 
 Welcome to my Oasis Infobyte Data Analytics Internship Projects repository!
 
@@ -36,7 +36,7 @@ To analyze retail sales data and identify sales trends, customer purchasing beha
 
 💡 KEY FINDINGS
 
-Metric| Result
+METRIC| RESULT
 Total Transactions| 1,000
 Total Revenue| ₹456,000
 Total Quantity Sold| 2,514
@@ -67,4 +67,4 @@ Highest Sales Month| May
 
 ⭐ ACKNOWLEDGEMENT
 
-Thank you for visiting my repository! More projects will be added as I progress through my internship.
+Thank you for visiting my repository!
