@@ -1,20 +1,20 @@
 Oasis Infobyte – Data Analytics Internship
 
-Welcome to my Oasis Infobyte Data Analytics Internship Projects repository.
+Welcome to my Oasis Infobyte Data Analytics Internship Projects repository!
 
-This repository contains the projects I am completing as part of the Oasis Infobyte Internship Program. These projects focus on practical data analysis, data cleaning, exploratory data analysis, and business insights using Python.
+This repository contains my practical projects completed during the Oasis Infobyte Internship Program, focusing on data analysis, data cleaning, visualization, and business insights.
 
 ---
 
-📂 Projects
+📂 PROJECTS
 
-🔹 Task 1: Retail Sales Exploratory Data Analysis (EDA)
+🔹 TASK 1: RETAIL SALES EXPLORATORY DATA ANALYSIS (EDA)
 
-🎯 Objective
+🎯 OBJECTIVE
 
-Analyze retail sales data to identify sales trends, customer purchasing behaviour, and product performance.
+To analyze retail sales data and identify sales trends, customer purchasing behaviour, and product performance.
 
-🛠️ Tools & Technologies
+🛠️ TOOLS & TECHNOLOGIES
 
 - Python
 - Pandas
@@ -23,40 +23,41 @@ Analyze retail sales data to identify sales trends, customer purchasing behaviou
 - Seaborn
 - Jupyter Notebook
 
-📊 Key Activities
+📊 KEY ACTIVITIES
 
 - Data loading and inspection
 - Data cleaning and preprocessing
 - Missing values and duplicate checking
-- Customer and product category analysis
+- Customer behaviour analysis
+- Product category analysis
 - Monthly sales trend analysis
 - Data visualization
 - Business insights and recommendations
 
-💡 Key Findings
+💡 KEY FINDINGS
 
-- Total Transactions: 1,000
-- Total Revenue: ₹456,000
-- Total Quantity Sold: 2,514
-- Best Selling Category: Clothing
-- Highest Revenue Category: Electronics
-- Highest Sales Month: May
+Metric| Result
+Total Transactions| 1,000
+Total Revenue| ₹456,000
+Total Quantity Sold| 2,514
+Best Selling Category| Clothing
+Highest Revenue Category| Electronics
+Highest Sales Month| May
 
 ---
 
-📚 Internship Learning
+📚 SKILLS & LEARNING
 
-Through these projects, I am developing practical skills in:
-
-- Python programming
+- Python Programming
 - Exploratory Data Analysis (EDA)
-- Data cleaning and preprocessing
-- Data visualization
-- Business insights and analytical thinking
+- Data Cleaning
+- Data Visualization
+- Business Analysis
+- Analytical Thinking
 
 ---
 
-🏢 Internship Details
+🏢 INTERNSHIP DETAILS
 
 - Organization: Oasis Infobyte
 - Domain: Data Analytics
@@ -64,4 +65,6 @@ Through these projects, I am developing practical skills in:
 
 ---
 
-⭐ Thank you for visiting my repository!
+⭐ ACKNOWLEDGEMENT
+
+Thank you for visiting my repository! More projects will be added as I progress through my internship.
