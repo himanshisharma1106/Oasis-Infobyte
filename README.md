@@ -2,7 +2,7 @@ OASIS INFOBYTE – DATA ANALYTICS INTERNSHIP
 
 Welcome to my Oasis Infobyte Data Analytics Internship Projects repository!
 
-This repository contains my practical projects completed during the Oasis Infobyte Internship Program, focusing on data analysis, data cleaning, visualization, and business insights.
+This repository showcases my practical projects completed during the Oasis Infobyte Internship Program, focusing on data analysis, data cleaning, visualization, and business insights.
 
 ---
 
@@ -12,7 +12,7 @@ This repository contains my practical projects completed during the Oasis Infoby
 
 🎯 OBJECTIVE
 
-To analyze retail sales data and identify sales trends, customer purchasing behaviour, and product performance.
+Analyze retail sales data to identify sales trends, customer purchasing behaviour, and product performance.
 
 🛠️ TOOLS & TECHNOLOGIES
 
@@ -25,14 +25,14 @@ To analyze retail sales data and identify sales trends, customer purchasing beha
 
 📊 KEY ACTIVITIES
 
-- Data loading and inspection
-- Data cleaning and preprocessing
-- Missing values and duplicate checking
-- Customer behaviour analysis
-- Product category analysis
-- Monthly sales trend analysis
-- Data visualization
-- Business insights and recommendations
+- Data Loading and Inspection
+- Data Cleaning and Preprocessing
+- Missing Values and Duplicate Checking
+- Customer Behaviour Analysis
+- Product Category Analysis
+- Monthly Sales Trend Analysis
+- Data Visualization
+- Business Insights and Recommendations
 
 💡 KEY FINDINGS
 
