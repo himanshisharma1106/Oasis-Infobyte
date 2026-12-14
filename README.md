@@ -1,14 +1,20 @@
 Oasis Infobyte – Data Analytics Internship
 
-This repository contains my Data Analytics internship projects completed as part of the Oasis Infobyte Internship Program.
+Welcome to my Oasis Infobyte Data Analytics Internship Projects repository.
 
-Projects
+This repository contains the projects I am completing as part of the Oasis Infobyte Internship Program. These projects focus on practical data analysis, data cleaning, exploratory data analysis, and business insights using Python.
 
-Task 1: Retail Sales Exploratory Data Analysis (EDA)
+---
 
-Objective: Analyze retail sales data to identify sales trends, customer purchasing behaviour, and product performance.
+📂 Projects
 
-Tools & Technologies:
+🔹 Task 1: Retail Sales Exploratory Data Analysis (EDA)
+
+🎯 Objective
+
+Analyze retail sales data to identify sales trends, customer purchasing behaviour, and product performance.
+
+🛠️ Tools & Technologies
 
 - Python
 - Pandas
@@ -17,7 +23,7 @@ Tools & Technologies:
 - Seaborn
 - Jupyter Notebook
 
-Key Activities:
+📊 Key Activities
 
 - Data loading and inspection
 - Data cleaning and preprocessing
@@ -27,7 +33,7 @@ Key Activities:
 - Data visualization
 - Business insights and recommendations
 
-Key Findings:
+💡 Key Findings
 
 - Total Transactions: 1,000
 - Total Revenue: ₹456,000
@@ -36,10 +42,26 @@ Key Findings:
 - Highest Revenue Category: Electronics
 - Highest Sales Month: May
 
-Internship Learning
+---
 
-Through these projects, I am developing practical skills in Python, Exploratory Data Analysis, data visualization, and business insights.
+📚 Internship Learning
 
-Internship Organization: Oasis Infobyte
+Through these projects, I am developing practical skills in:
 
-Author: Himanshi Sharma
+- Python programming
+- Exploratory Data Analysis (EDA)
+- Data cleaning and preprocessing
+- Data visualization
+- Business insights and analytical thinking
+
+---
+
+🏢 Internship Details
+
+- Organization: Oasis Infobyte
+- Domain: Data Analytics
+- Author: Himanshi Sharma
+
+---
+
+⭐ Thank you for visiting my repository!
