@@ -2,112 +2,108 @@ PROJECT 03: NETFLIX DATA CLEANING AND ANALYSIS
 
 PROJECT OVERVIEW
 
-This project focuses on cleaning and analyzing the Netflix Movies and TV Shows dataset using Python. The main objective is to perform data cleaning, exploratory data analysis (EDA), and data visualization to discover meaningful insights.
+This project focuses on cleaning and analyzing the Netflix Movies and TV Shows dataset using Python. The objective is to perform data cleaning, exploratory data analysis (EDA), and visualization to identify meaningful insights and trends.
 
-OBJECTIVES
+PROJECT OBJECTIVES
 
-- Analyze Netflix Movies and TV Shows data.
+- Understand and explore the Netflix dataset.
 - Identify and handle missing values.
 - Check duplicate records.
-- Explore content distribution by country and genre.
-- Analyze release years and content addition trends.
-- Visualize important findings.
+- Analyze Movies and TV Shows distribution.
+- Identify top content-producing countries.
+- Explore popular genres and directors.
+- Analyze movie duration and TV Show seasons.
+- Visualize Netflix content trends.
 
-TOOLS AND TECHNOLOGIES
+TOOLS AND TECHNOLOGIES USED
 
 - Python
+- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
 
 DATASET INFORMATION
 
 - Dataset Name: Netflix Movies and TV Shows
-- Original Records: 8,807
+- Original Dataset Size: 8,807 Rows
 - Total Columns: 12
-- Cleaned Records: 8,790
+- Cleaned Dataset Size: 8,790 Rows
 
 DATASET COLUMNS
 
-- show_id
-- type
-- title
-- director
-- cast
-- country
-- date_added
-- release_year
-- rating
-- duration
-- listed_in
-- description
+1. show_id
+2. type
+3. title
+4. director
+5. cast
+6. country
+7. date_added
+8. release_year
+9. rating
+10. duration
+11. listed_in
+12. description
 
-DATA CLEANING
+DATA CLEANING PROCESS
 
-1. Missing Values Handling
+1. DATA LOADING
+
+- Imported required Python libraries.
+- Loaded the dataset using Pandas.
+- Displayed the first five records.
+
+2. DATA EXPLORATION
+
+- Checked dataset dimensions.
+- Examined data types and column information.
+- Generated statistical summaries.
+
+3. MISSING VALUES HANDLING
 
 - Replaced missing Director, Cast, and Country values with "Unknown".
 - Removed rows with missing Date Added, Rating, and Duration.
+- Verified missing values after cleaning.
 
-2. Duplicate Records
+4. DUPLICATE RECORDS
 
 - Checked duplicate records.
 - No duplicate rows were found.
 
-3. Data Verification
-
-- Verified the cleaned dataset.
-- All remaining columns had zero missing values.
-
 EXPLORATORY DATA ANALYSIS (EDA)
 
-1. Movies vs TV Shows
+1. MOVIES VS TV SHOWS ANALYSIS
 
-Analyzed the distribution of Movies and TV Shows.
+Analyzed the distribution of Movies and TV Shows available on Netflix.
 
-2. Top 10 Countries
+2. TOP 10 COUNTRIES ANALYSIS
 
-Identified the countries with the highest Netflix content.
+Identified the countries contributing the highest number of Netflix titles.
 
-3. Release Year Analysis
+3. RELEASE YEAR ANALYSIS
 
-Analyzed Netflix titles according to their release years.
+Explored Netflix content distribution across different release years.
 
-4. Genre Analysis
+4. GENRE ANALYSIS
 
-Identified the most popular content genres.
+Identified the most common genres available on Netflix.
 
-5. Directors Analysis
+5. TOP 10 DIRECTORS ANALYSIS
 
-Identified the top 10 directors based on title counts.
+Identified directors with the highest number of titles.
 
-6. Movie Duration Analysis
+6. MOVIE DURATION ANALYSIS
 
 Calculated average, shortest, and longest movie durations.
 
-7. TV Shows Seasons Analysis
+7. TV SHOWS SEASONS ANALYSIS
 
-Analyzed the average and maximum number of seasons.
+Analyzed average seasons, maximum seasons, and season distribution.
 
-8. Content Added by Year
+8. CONTENT ADDED BY YEAR
 
-Identified the year with the highest number of added titles.
-
-KEY FINDINGS AND INSIGHTS
-
-Metric| Result
-Total Titles| 8,790
-Movies| 6,126
-TV Shows| 2,664
-Top Country| United States
-Top Genre| International Movies
-Top Director| Rajiv Chilaka
-Average Movie Duration| 99.58 Minutes
-Average TV Show Seasons| 1.75
-Maximum Seasons| 17
-Highest Content Added Year| 2019
+Identified the year in which Netflix added the highest number of titles.
 
 DATA VISUALIZATION
 
@@ -115,22 +111,60 @@ Created visualizations using Matplotlib and Seaborn:
 
 - Movies vs TV Shows Bar Chart
 - Top 10 Countries Bar Chart
-- Release Year Line Chart
+- Netflix Content Release Year Line Chart
 - Top 10 Genres Bar Chart
 - Top 10 Directors Bar Chart
 - Movies vs TV Shows Yearly Trend
 - TV Shows Seasons Bar Chart
-- Content Added by Year Bar Chart
+- Netflix Content Added by Year Bar Chart
+
+KEY FINDINGS AND INSIGHTS
+
+METRIC| RESULT
+Total Cleaned Titles| 8,790
+Total Movies| 6,126
+Total TV Shows| 2,664
+Top Content Country| United States
+Top Genre| International Movies
+Top Director| Rajiv Chilaka
+Average Movie Duration| 99.58 Minutes
+Average TV Show Seasons| 1.75
+Maximum TV Show Seasons| 17
+Highest Content Added Year| 2019
+
+IMPORTANT INSIGHTS
+
+1. Movies represent a larger share of Netflix content than TV Shows.
+2. The United States has the highest number of Netflix titles.
+3. International Movies is the most common genre.
+4. Rajiv Chilaka has the highest number of titles among the analyzed directors.
+5. The average movie duration is approximately 100 minutes.
+6. Most TV Shows have only one season.
+7. Netflix added the highest number of titles in 2019.
+
+SKILLS GAINED
+
+- Python Programming
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Manipulation
+- Missing Values Handling
+- Data Visualization
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Analytical Thinking
 
 PROJECT FILES
 
-- Data_Cleaning_Analysis.ipynb – Complete Python analysis.
-- netflix_titles.csv – Dataset used for the project.
+- Data_Cleaning_Analysis.ipynb – Complete Python analysis and visualizations.
+- netflix_titles.csv – Dataset used for analysis.
 - README.md – Project documentation.
 
 CONCLUSION
 
-Successfully completed Netflix Data Cleaning and Exploratory Data Analysis using Python. The project provided useful insights into Netflix content distribution, popular genres, top countries, directors, movie durations, and TV Show seasons.
+Successfully completed Netflix Data Cleaning and Exploratory Data Analysis using Python. The project provided valuable insights into Netflix content distribution, popular genres, countries, directors, movie durations, and TV Show seasons.
+
+This project strengthened practical knowledge of Python, Data Cleaning, Exploratory Data Analysis, and Data Visualization.
 
 PROJECT DETAILS
 
