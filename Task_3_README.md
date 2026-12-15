@@ -1,96 +1,87 @@
 PROJECT 03: NETFLIX DATA CLEANING AND ANALYSIS
 
-1. Project Overview
+PROJECT OVERVIEW
 
-This project focuses on Data Cleaning and Exploratory Data Analysis (EDA) of the Netflix Movies and TV Shows dataset using Python. The objective is to clean the dataset, identify patterns, analyze content distribution, and generate meaningful insights through data visualization.
+This project focuses on cleaning and analyzing the Netflix Movies and TV Shows dataset using Python. The main objective is to perform data cleaning, exploratory data analysis (EDA), and data visualization to discover meaningful insights.
 
-2. Project Objectives
+OBJECTIVES
 
-- To explore the Netflix dataset.
-- To identify and handle missing values.
-- To check duplicate records.
-- To analyze Movies and TV Shows distribution.
-- To identify top content-producing countries.
-- To analyze popular genres and directors.
-- To explore movie duration and TV Show seasons.
-- To visualize Netflix content trends.
+- Analyze Netflix Movies and TV Shows data.
+- Identify and handle missing values.
+- Check duplicate records.
+- Explore content distribution by country and genre.
+- Analyze release years and content addition trends.
+- Visualize important findings.
 
-3. Tools & Technologies Used
+TOOLS AND TECHNOLOGIES
 
 - Python
-- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Jupyter Notebook
 
-4. Dataset Information
+DATASET INFORMATION
 
-The dataset contains information about Netflix Movies and TV Shows.
+- Dataset Name: Netflix Movies and TV Shows
+- Original Records: 8,807
+- Total Columns: 12
+- Cleaned Records: 8,790
 
-Original Dataset: 8,807 Rows × 12 Columns
+DATASET COLUMNS
 
-Dataset Columns
+- show_id
+- type
+- title
+- director
+- cast
+- country
+- date_added
+- release_year
+- rating
+- duration
+- listed_in
+- description
 
-1. show_id
-2. type
-3. title
-4. director
-5. cast
-6. country
-7. date_added
-8. release_year
-9. rating
-10. duration
-11. listed_in
-12. description
+DATA CLEANING
 
-5. Data Cleaning Process
-
-Step 1: Data Loading
-
-- Imported required Python libraries.
-- Loaded the dataset using Pandas.
-
-Step 2: Data Exploration
-
-- Checked dataset shape.
-- Examined column names and data types.
-- Generated statistical summaries.
-
-Step 3: Missing Values Handling
+1. Missing Values Handling
 
 - Replaced missing Director, Cast, and Country values with "Unknown".
 - Removed rows with missing Date Added, Rating, and Duration.
 
-Step 4: Duplicate Records
+2. Duplicate Records
 
 - Checked duplicate records.
 - No duplicate rows were found.
 
-6. Exploratory Data Analysis (EDA)
+3. Data Verification
 
-The following analyses were performed:
+- Verified the cleaned dataset.
+- All remaining columns had zero missing values.
 
-1. Movies vs TV Shows Analysis
+EXPLORATORY DATA ANALYSIS (EDA)
 
-Analyzed the distribution of Movies and TV Shows available on Netflix.
+1. Movies vs TV Shows
 
-2. Top 10 Countries Analysis
+Analyzed the distribution of Movies and TV Shows.
 
-Identified the countries contributing the highest number of Netflix titles.
+2. Top 10 Countries
+
+Identified the countries with the highest Netflix content.
 
 3. Release Year Analysis
 
-Explored Netflix content distribution across different release years.
+Analyzed Netflix titles according to their release years.
 
 4. Genre Analysis
 
-Identified the most common Netflix content genres.
+Identified the most popular content genres.
 
-5. Top 10 Directors Analysis
+5. Directors Analysis
 
-Identified directors with the highest number of titles.
+Identified the top 10 directors based on title counts.
 
 6. Movie Duration Analysis
 
@@ -98,76 +89,50 @@ Calculated average, shortest, and longest movie durations.
 
 7. TV Shows Seasons Analysis
 
-Analyzed average seasons and the distribution of TV Shows by seasons.
+Analyzed the average and maximum number of seasons.
 
 8. Content Added by Year
 
-Identified the years in which Netflix added the most content.
+Identified the year with the highest number of added titles.
 
-7. Data Visualization
-
-Created the following visualizations using Matplotlib and Seaborn:
-
-- Movies vs TV Shows Bar Chart
-- Top 10 Countries Bar Chart
-- Netflix Content Release Year Line Chart
-- Top 10 Genres Bar Chart
-- Top 10 Directors Bar Chart
-- Movies vs TV Shows Yearly Trend
-- TV Shows Seasons Bar Chart
-- Netflix Content Added by Year Bar Chart
-
-8. Key Findings & Insights
+KEY FINDINGS AND INSIGHTS
 
 Metric| Result
-Total Cleaned Titles| 8,790
-Total Movies| 6,126
-Total TV Shows| 2,664
+Total Titles| 8,790
+Movies| 6,126
+TV Shows| 2,664
 Top Country| United States
 Top Genre| International Movies
 Top Director| Rajiv Chilaka
 Average Movie Duration| 99.58 Minutes
 Average TV Show Seasons| 1.75
-Maximum TV Show Seasons| 17
+Maximum Seasons| 17
 Highest Content Added Year| 2019
 
-Important Insights
+DATA VISUALIZATION
 
-1. Movies account for a larger share of Netflix content than TV Shows.
-2. The United States has the highest number of Netflix titles.
-3. International Movies is the most common genre.
-4. Rajiv Chilaka has the highest number of titles among the analyzed directors.
-5. The average movie duration is approximately 100 minutes.
-6. Most TV Shows have only one season.
-7. Netflix added the highest number of titles in 2019.
+Created visualizations using Matplotlib and Seaborn:
 
-9. Project Files
+- Movies vs TV Shows Bar Chart
+- Top 10 Countries Bar Chart
+- Release Year Line Chart
+- Top 10 Genres Bar Chart
+- Top 10 Directors Bar Chart
+- Movies vs TV Shows Yearly Trend
+- TV Shows Seasons Bar Chart
+- Content Added by Year Bar Chart
 
-- Data_Cleaning_Analysis.ipynb – Complete Python analysis and visualizations.
-- netflix_titles.csv – Original Netflix dataset.
+PROJECT FILES
+
+- Data_Cleaning_Analysis.ipynb – Complete Python analysis.
+- netflix_titles.csv – Dataset used for the project.
 - README.md – Project documentation.
 
-10. Skills Gained
+CONCLUSION
 
-- Python Programming
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Data Manipulation
-- Missing Values Handling
-- Data Visualization
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Analytical Thinking
+Successfully completed Netflix Data Cleaning and Exploratory Data Analysis using Python. The project provided useful insights into Netflix content distribution, popular genres, top countries, directors, movie durations, and TV Show seasons.
 
-11. Conclusion
-
-Successfully performed data cleaning and Exploratory Data Analysis on the Netflix dataset using Python. Identified meaningful insights related to content distribution, countries, genres, directors, movie durations, and TV Show seasons.
-
-This project helped strengthen practical knowledge of Python, Data Analytics, Data Cleaning, and Data Visualization.
-
----
-
-Project Details
+PROJECT DETAILS
 
 - Internship: Oasis Infobyte
 - Task: Task 3 – Data Cleaning
