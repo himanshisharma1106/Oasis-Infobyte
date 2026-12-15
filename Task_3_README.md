@@ -1,6 +1,6 @@
 # **PROJECT 03: NETFLIX DATA CLEANING AND ANALYSIS**
 
-### **PROJECT OVERVIEW**
+### **📂PROJECT OVERVIEW**
 This project focuses on cleaning and analyzing the Netflix Movies and TV Shows dataset using Python. The main objective is to perform data cleaning, exploratory data analysis (EDA), and data visualization to discover meaningful insights.
 
 ---
