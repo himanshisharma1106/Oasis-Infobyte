@@ -1,6 +1,6 @@
 # Task 2: Customer Segmentation Analysis
 
-## Project Overview
+## 📂Project Overview
 This project focuses on customer segmentation using Python and K-Means Clustering. The Mall Customers dataset is analyzed to identify different customer groups based on annual income and spending score.
 
 ## Objectives
