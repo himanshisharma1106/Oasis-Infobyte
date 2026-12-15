@@ -1,8 +1,16 @@
-#Task 3: Netflix Data Cleaning and Analysis
+Task 3: Netflix Data Cleaning and Analysis
 
 Project Overview
 
-This project focuses on cleaning and analyzing the Netflix Movies and TV Shows dataset using Python. The dataset is explored to identify content distribution, popular genres, top countries, directors, movie durations, and TV show trends.
+This project focuses on cleaning and analyzing the Netflix Movies and TV Shows dataset using Python. The analysis explores content distribution, popular genres, top countries, directors, movie durations, and TV show trends to extract meaningful insights.
+
+Dataset Description
+
+The Netflix Movies and TV Shows dataset contains information about movies and TV shows available on Netflix. It includes details such as show ID, content type, title, director, cast, country, date added, release year, rating, duration, genre, and description.
+
+- Original Records: 8,807
+- Total Columns: 12
+- Cleaned Records: 8,790
 
 Objectives
 
@@ -50,18 +58,18 @@ Key Results
 - Average TV Show Seasons: 1.75
 - Highest Content Added Year: 2019
 
-Key Insights
+Highlights
 
-1. Movies make up a larger share of Netflix content than TV Shows.
-2. The United States has the highest number of titles.
-3. International Movies is the most common genre.
-4. Rajiv Chilaka has the highest number of titles among the analyzed directors.
-5. Most TV Shows have only one season.
-6. Netflix added the highest number of titles in 2019.
+- Successfully cleaned the Netflix dataset.
+- Handled missing values using Pandas.
+- Performed Exploratory Data Analysis (EDA).
+- Created multiple data visualizations.
+- Analyzed content trends and patterns.
+- Extracted meaningful insights.
 
 Conclusion
 
-The project successfully cleaned and analyzed the Netflix dataset using Python. The analysis revealed useful insights into Netflix content distribution, popular genres, countries, directors, movie durations, and TV show seasons.
+The project successfully cleaned and analyzed the Netflix Movies and TV Shows dataset using Python. The analysis provided useful insights into Netflix content distribution, popular genres, countries, directors, movie durations, and TV show seasons.
 
 Author
 
